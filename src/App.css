@@ -1,0 +1,21 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.schedule ul {
+  height: 50vh;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  font-size: 24px;
+}
+
+.add-task {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px
+}
